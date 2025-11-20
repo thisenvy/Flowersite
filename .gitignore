@@ -1,0 +1,28 @@
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Bb]uildArtifacts/
+[Oo]bj/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Asset meta files
+*.pidb
+*.suo
+*.user
+*.userprefs
+
+# Auto-generated VS/JetBrains files
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+
+# Logs
+*.log
+
+# Crash data
+sysinfo.txt
+
